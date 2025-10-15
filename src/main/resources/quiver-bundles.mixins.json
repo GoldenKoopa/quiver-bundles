@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "eu.goldenkoopa.quiverbundles.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+        "PlayerEntityMixin",
+        "RangedWeaponItemMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

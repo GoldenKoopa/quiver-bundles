@@ -1,0 +1,13 @@
+accessWidener v2 named
+
+accessible method net/minecraft/item/RangedWeaponItem load (Lnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemStack;Lnet/minecraft/entity/LivingEntity;)Ljava/util/List;
+
+accessible method net/minecraft/item/BundleItem onContentChanged (Lnet/minecraft/entity/player/PlayerEntity;)V
+
+accessible method net/minecraft/item/RangedWeaponItem getProjectile (Lnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemStack;Lnet/minecraft/entity/LivingEntity;Z)Lnet/minecraft/item/ItemStack;
+
+accessible field net/minecraft/component/type/BundleContentsComponent$Builder stacks Ljava/util/List;
+
+accessible field net/minecraft/component/type/BundleContentsComponent$Builder occupancy Lorg/apache/commons/lang3/math/Fraction;
+
+accessible method net/minecraft/component/type/BundleContentsComponent getOccupancy (Lnet/minecraft/item/ItemStack;)Lorg/apache/commons/lang3/math/Fraction;

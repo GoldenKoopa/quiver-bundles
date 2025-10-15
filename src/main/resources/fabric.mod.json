@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "quiver-bundles",
+	"version": "${version}",
+	"name": "Quiver-Bundles",
+	"description": "a serverside mod utilizing bundles as quivers",
+	"authors": [
+		"GoldenKoopa"
+	],
+	"contact": {
+		"sources": "https://github.com/GoldenKoopa/quiver-bundles"
+	},
+	"license": "GPLv3",
+	"icon": "assets/quiver-bundles/icon.png",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+			"eu.goldenkoopa.quiverbundles.QuiverBundles"
+		]
+	},
+	"mixins": [
+		"quiver-bundles.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
